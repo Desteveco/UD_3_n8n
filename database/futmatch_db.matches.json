@@ -1,0 +1,408 @@
+[{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164566"
+  },
+  "date": {
+    "$date": "2026-03-01T10:00:00.000Z"
+  },
+  "capacity": 22,
+  "field": {
+    "_id": {
+      "$oid": "698b2ef1106a87382230b975"
+    },
+    "name": "Estadio Municipal de Balaídos",
+    "location": "Av. de Balaídos, Vigo",
+    "capacity": 29000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d98"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498d9e"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da1"
+    },
+    {
+      "$oid": "699b6f85a8e8beb8bfaf5604"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164567"
+  },
+  "date": {
+    "$date": "2026-03-01T12:30:00.000Z"
+  },
+  "capacity": 14,
+  "field": {
+    "_id": {
+      "$oid": "698b24b3d7adfb909c718345"
+    },
+    "name": "Campo de Fútbol de Pardavila",
+    "location": "Marín (Cerca de Vigo)",
+    "capacity": 1000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d99"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da3"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164568"
+  },
+  "date": {
+    "$date": "2026-03-02T19:00:00.000Z"
+  },
+  "capacity": 10,
+  "field": {
+    "_id": {
+      "$oid": "698b2ef1106a87382230b975"
+    },
+    "name": "Estadio Municipal de Balaídos",
+    "location": "Av. de Balaídos, Vigo",
+    "capacity": 29000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9a"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498d9d"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da0"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164569"
+  },
+  "date": {
+    "$date": "2026-03-03T21:00:00.000Z"
+  },
+  "capacity": 22,
+  "field": {
+    "_id": {
+      "$oid": "698b24b3d7adfb909c718345"
+    },
+    "name": "Campo de Fútbol de Pardavila",
+    "location": "Marín (Cerca de Vigo)",
+    "capacity": 1000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9b"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da2"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a616456a"
+  },
+  "date": {
+    "$date": "2026-03-04T18:00:00.000Z"
+  },
+  "capacity": 12,
+  "field": {
+    "_id": {
+      "$oid": "698b2ef1106a87382230b975"
+    },
+    "name": "Estadio Municipal de Balaídos",
+    "location": "Av. de Balaídos, Vigo",
+    "capacity": 29000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9c"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498d9f"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a616456b"
+  },
+  "date": {
+    "$date": "2026-03-05T20:30:00.000Z"
+  },
+  "capacity": 22,
+  "field": {
+    "_id": {
+      "$oid": "698b24b3d7adfb909c718345"
+    },
+    "name": "Campo de Fútbol de Pardavila",
+    "location": "Marín (Cerca de Vigo)",
+    "capacity": 1000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d98"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da3"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da1"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a616456c"
+  },
+  "date": {
+    "$date": "2026-03-06T17:00:00.000Z"
+  },
+  "capacity": 14,
+  "field": {
+    "_id": {
+      "$oid": "698b2ef1106a87382230b975"
+    },
+    "name": "Estadio Municipal de Balaídos",
+    "location": "Av. de Balaídos, Vigo",
+    "capacity": 29000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d99"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498d9e"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a616456d"
+  },
+  "date": {
+    "$date": "2026-03-07T11:00:00.000Z"
+  },
+  "capacity": 10,
+  "field": {
+    "_id": {
+      "$oid": "698b24b3d7adfb909c718345"
+    },
+    "name": "Campo de Fútbol de Pardavila",
+    "location": "Marín (Cerca de Vigo)",
+    "capacity": 1000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9a"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da2"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a616456e"
+  },
+  "date": {
+    "$date": "2026-03-08T19:30:00.000Z"
+  },
+  "capacity": 22,
+  "field": {
+    "_id": {
+      "$oid": "698b2ef1106a87382230b975"
+    },
+    "name": "Estadio Municipal de Balaídos",
+    "location": "Av. de Balaídos, Vigo",
+    "capacity": 29000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9b"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498d9d"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da0"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a616456f"
+  },
+  "date": {
+    "$date": "2026-03-09T21:00:00.000Z"
+  },
+  "capacity": 12,
+  "field": {
+    "_id": {
+      "$oid": "698b24b3d7adfb909c718345"
+    },
+    "name": "Campo de Fútbol de Pardavila",
+    "location": "Marín (Cerca de Vigo)",
+    "capacity": 1000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9c"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da1"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164570"
+  },
+  "date": {
+    "$date": "2026-03-10T18:00:00.000Z"
+  },
+  "capacity": 22,
+  "field": {
+    "_id": {
+      "$oid": "698b2ef1106a87382230b975"
+    },
+    "name": "Estadio Municipal de Balaídos",
+    "location": "Av. de Balaídos, Vigo",
+    "capacity": 29000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d98"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498d9f"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164571"
+  },
+  "date": {
+    "$date": "2026-03-11T20:00:00.000Z"
+  },
+  "capacity": 14,
+  "field": {
+    "_id": {
+      "$oid": "698b24b3d7adfb909c718345"
+    },
+    "name": "Campo de Fútbol de Pardavila",
+    "location": "Marín (Cerca de Vigo)",
+    "capacity": 1000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d99"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da2"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da3"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164572"
+  },
+  "date": {
+    "$date": "2026-03-12T17:30:00.000Z"
+  },
+  "capacity": 10,
+  "field": {
+    "_id": {
+      "$oid": "698b2ef1106a87382230b975"
+    },
+    "name": "Estadio Municipal de Balaídos",
+    "location": "Av. de Balaídos, Vigo",
+    "capacity": 29000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9a"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498d9e"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164573"
+  },
+  "date": {
+    "$date": "2026-03-13T19:00:00.000Z"
+  },
+  "capacity": 22,
+  "field": {
+    "_id": {
+      "$oid": "698b24b3d7adfb909c718345"
+    },
+    "name": "Campo de Fútbol de Pardavila",
+    "location": "Marín (Cerca de Vigo)",
+    "capacity": 1000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9b"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498da0"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+},
+{
+  "_id": {
+    "$oid": "699da547a69d0b05a6164574"
+  },
+  "date": {
+    "$date": "2026-03-14T12:00:00.000Z"
+  },
+  "capacity": 12,
+  "field": {
+    "_id": {
+      "$oid": "698b2ef1106a87382230b975"
+    },
+    "name": "Estadio Municipal de Balaídos",
+    "location": "Av. de Balaídos, Vigo",
+    "capacity": 29000
+  },
+  "players": [
+    {
+      "$oid": "699d94015d50fcfc1e498d9c"
+    },
+    {
+      "$oid": "699d94015d50fcfc1e498d9d"
+    }
+  ],
+  "_class": "edu.teis.futmatch.model.Match"
+}]
